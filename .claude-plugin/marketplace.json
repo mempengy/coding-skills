@@ -1,0 +1,138 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "coding-skills",
+  "owner": {
+    "name": "Muhammad Aditya Hilmy",
+    "email": "hilmy@mempengy.com"
+  },
+  "metadata": {
+    "description": "Curated Claude Code plugin marketplace of public coding skills",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "frontend-and-mcp-skills",
+      "description": "Official Anthropic technical skills (frontend-design, webapp-testing, mcp-builder, claude-api) from anthropics/skills.",
+      "author": {
+        "name": "Anthropic"
+      },
+      "homepage": "https://github.com/anthropics/skills",
+      "category": "development",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/frontend-design",
+        "./skills/webapp-testing",
+        "./skills/mcp-builder",
+        "./skills/claude-api"
+      ]
+    },
+    {
+      "name": "superpowers",
+      "description": "Disciplined agentic software engineering workflow (brainstorming, TDD, systematic debugging, subagent-driven development, git worktrees) from obra/superpowers.",
+      "author": {
+        "name": "Jesse Vincent"
+      },
+      "homepage": "https://github.com/obra/superpowers",
+      "category": "development",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      }
+    },
+    {
+      "name": "addyosmani-agent-skills",
+      "description": "Production-grade SDLC skills covering specs, task breakdown, incremental implementation, TDD, debugging, code review, and shipping from addyosmani/agent-skills.",
+      "author": {
+        "name": "Addy Osmani"
+      },
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "category": "development",
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/spec-driven-development",
+        "./skills/planning-and-task-breakdown",
+        "./skills/incremental-implementation",
+        "./skills/test-driven-development",
+        "./skills/debugging-and-error-recovery",
+        "./skills/code-review-and-quality",
+        "./skills/ship"
+      ]
+    },
+    {
+      "name": "vercel-agent-skills",
+      "description": "Framework-optimized frontend and deployment skills (React/Next.js performance, web design guidelines, Vercel deployments) from vercel-labs/agent-skills.",
+      "author": {
+        "name": "Vercel"
+      },
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "category": "frontend",
+      "source": {
+        "source": "github",
+        "repo": "vercel-labs/agent-skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills"
+      ]
+    },
+    {
+      "name": "supabase-agent-skills",
+      "description": "Official Supabase and Postgres best practices, schema design, RLS, and query optimization skills from supabase/agent-skills.",
+      "author": {
+        "name": "Supabase"
+      },
+      "homepage": "https://github.com/supabase/agent-skills",
+      "category": "database",
+      "source": {
+        "source": "github",
+        "repo": "supabase/agent-skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills"
+      ]
+    },
+    {
+      "name": "trailofbits-security-skills",
+      "description": "Security auditing, vulnerability research, differential code review, and static analysis skills from trailofbits/skills.",
+      "author": {
+        "name": "Trail of Bits"
+      },
+      "homepage": "https://github.com/trailofbits/skills",
+      "category": "security",
+      "source": {
+        "source": "github",
+        "repo": "trailofbits/skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills"
+      ]
+    },
+    {
+      "name": "cloudflare-skills",
+      "description": "Cloudflare Developer Platform skills for Workers, Durable Objects, Vectorize, and edge architectures from cloudflare/skills.",
+      "author": {
+        "name": "Cloudflare"
+      },
+      "homepage": "https://github.com/cloudflare/skills",
+      "category": "cloud",
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills"
+      ]
+    }
+  ]
+}
